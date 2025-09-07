@@ -1,0 +1,16 @@
+body {
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background: radial-gradient(circle at center, #fff8e7, #fceabb);
+  font-family: 'Poppins', sans-serif;
+}
+
+.title {
+  margin: 20px;
+  font-size: 2rem;
+  color: #e65100;
+  text-shadow: 2px 2px 8px rgba(255, 140, 0, 0.6);
+}
